@@ -1326,3 +1326,9 @@ Date: 26.11.27
 ```
 I don't think there is any truth. There are only points of view.
 ```
+
+---
+Date: 26.11.29
+```
+Realize deeply that the present moment is all you ever have.
+```
