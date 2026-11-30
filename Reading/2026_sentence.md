@@ -1332,3 +1332,9 @@ Date: 26.11.29
 ```
 Realize deeply that the present moment is all you ever have.
 ```
+
+---
+Date: 26.11.30
+```
+Don't gain the world and lose your soul. Wisdom is better than silver and gold.
+```
