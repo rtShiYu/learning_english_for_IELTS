@@ -1338,3 +1338,9 @@ Date: 26.11.30
 ```
 Don't gain the world and lose your soul. Wisdom is better than silver and gold.
 ```
+
+---
+Date: 26.12.01
+```
+The goal is not to show how great you are to others, but how vulnerable you are to yourself.
+```
