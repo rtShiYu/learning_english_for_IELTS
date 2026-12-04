@@ -1344,3 +1344,9 @@ Date: 26.12.01
 ```
 The goal is not to show how great you are to others, but how vulnerable you are to yourself.
 ```
+
+---
+Date: 26.12.04
+```
+The invariable mark of wisdom is to see the miraculous in the common.
+```
