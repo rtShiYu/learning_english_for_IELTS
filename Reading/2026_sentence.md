@@ -1356,3 +1356,9 @@ Date: 26.12.05
 ```
 Action is the foundational key to all success.
 ```
+
+---
+Date: 26.12.06
+```
+The cave you fear to enter holds the treasure you seek.
+```
