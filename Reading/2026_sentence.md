@@ -1362,3 +1362,9 @@ Date: 26.12.06
 ```
 The cave you fear to enter holds the treasure you seek.
 ```
+
+---
+Date: 26.12.08
+```
+The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest.
+```
