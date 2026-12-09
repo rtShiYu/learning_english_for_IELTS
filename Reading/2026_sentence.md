@@ -1368,3 +1368,9 @@ Date: 26.12.08
 ```
 The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest.
 ```
+
+---
+Date: 26.12.09
+```
+Believe you can and you're halfway there.
+```
