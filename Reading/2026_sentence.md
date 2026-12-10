@@ -1374,3 +1374,9 @@ Date: 26.12.09
 ```
 Believe you can and you're halfway there.
 ```
+
+---
+Date: 26.12.10
+```
+Don't watch the clock; do what it does. Keep going.
+```
