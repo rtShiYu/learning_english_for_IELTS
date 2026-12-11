@@ -1380,3 +1380,9 @@ Date: 26.12.10
 ```
 Don't watch the clock; do what it does. Keep going.
 ```
+
+---
+Date: 26.12.11
+```
+When you know what you want, and want it bad enough, you will find a way to get it.
+```
