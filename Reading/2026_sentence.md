@@ -1386,3 +1386,10 @@ Date: 26.12.11
 ```
 When you know what you want, and want it bad enough, you will find a way to get it.
 ```
+
+---
+Date: 26.12.12
+```
+Whenever you find yourself on the side of the majority, it is time to reform,
+每当你发现自己站在多数人一边时, 就是时候进行反思而改进了.
+```
