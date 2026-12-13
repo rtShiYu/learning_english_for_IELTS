@@ -1393,3 +1393,9 @@ Date: 26.12.12
 Whenever you find yourself on the side of the majority, it is time to reform,
 每当你发现自己站在多数人一边时, 就是时候进行反思而改进了.
 ```
+
+---
+Date: 26.12.13
+```
+Great things are done by a series of small things brought together.
+```
