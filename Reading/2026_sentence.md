@@ -1399,3 +1399,9 @@ Date: 26.12.13
 ```
 Great things are done by a series of small things brought together.
 ```
+
+---
+Date: 26.12.19
+```
+There are two ways of seeing: with the body and with the soul. The body's sight can sometimes forget, but the soul remembers forever.
+```
