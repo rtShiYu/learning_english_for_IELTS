@@ -1177,3 +1177,14 @@ footage
 landscape
 overwhelmed
 ```
+
+---
+Date: 26.12.20
+```
+tough
+luggage
+rocky
+rolled off
+scary
+boulders
+```
