@@ -1405,3 +1405,9 @@ Date: 26.12.19
 ```
 There are two ways of seeing: with the body and with the soul. The body's sight can sometimes forget, but the soul remembers forever.
 ```
+
+---
+Date: 26.12.21
+```
+True life is lived when tiny changes occur.
+```
