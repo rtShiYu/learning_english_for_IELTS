@@ -1411,3 +1411,9 @@ Date: 26.12.21
 ```
 True life is lived when tiny changes occur.
 ```
+
+---
+Date: 26.12.22
+```
+Being ignorant is not so much a shame, as being unwilling to learn.
+```
