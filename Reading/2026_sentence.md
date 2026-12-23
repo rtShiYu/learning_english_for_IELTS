@@ -1417,3 +1417,10 @@ Date: 26.12.22
 ```
 Being ignorant is not so much a shame, as being unwilling to learn.
 ```
+
+
+---
+Date: 26.12.23
+```
+Even a hare will bite when it is cornered.
+```
