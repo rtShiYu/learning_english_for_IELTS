@@ -1430,3 +1430,9 @@ Date: 26.12.24
 ```
 The most effective way to do it, is to do it.
 ```
+
+---
+Date: 26.12.25
+```
+Everything is created twice, first in the mind and then in reality.
+```
