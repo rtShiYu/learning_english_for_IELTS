@@ -1436,3 +1436,9 @@ Date: 26.12.25
 ```
 Everything is created twice, first in the mind and then in reality.
 ```
+
+---
+Date: 26.12.26
+```
+Don't Let Yesterday Take Up Too Much Of Today.
+```
