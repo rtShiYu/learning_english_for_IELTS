@@ -1448,3 +1448,9 @@ Date: 26.12.27
 ```
 You have brains in your head. You have feet in your shoes. You can steer yourself any direction you choose.
 ```
+
+---
+Date: 26.12.28
+```
+If you're losing your soul and you know it, then you've still got a soul left to lose.
+```
