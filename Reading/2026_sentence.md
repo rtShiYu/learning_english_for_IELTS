@@ -1454,3 +1454,9 @@ Date: 26.12.28
 ```
 If you're losing your soul and you know it, then you've still got a soul left to lose.
 ```
+
+---
+Date: 26.12.29
+```
+There is a charm about the forbidden that makes it unspeakably desirable.
+```
