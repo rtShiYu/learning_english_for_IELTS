@@ -1460,3 +1460,9 @@ Date: 26.12.29
 ```
 There is a charm about the forbidden that makes it unspeakably desirable.
 ```
+
+---
+Date: 26.12.30
+```
+If the misery of the poor be caused not by the laws of nature, but by our institutions, great is our sin.
+```
